@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yashvithjs07-eng.github.io/love-wishes/sitemap.xml
